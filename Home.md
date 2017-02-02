@@ -1,0 +1,3 @@
+Welcome to the LifeMatters wiki!
+Nikar are an average person who has completed the bachelors. He has a good job and is happy with everything he has. He earns enough for himself and family. He also has a girlfriend. But one day she leaves him because her family doesn’t like him and wants her to marry some other guy. From then he is going crazy. He loved her very much. Now he couldn’t concentrate on his work and family. Everything is a complete mess for him now. Everywhere he goes, all he has in mind is her. She was preparing for her marriage. He even went with her to do her shopping. But you are dying inside. After a week is her marriage. He wants to die. What would you do if you were him?
+a.	
